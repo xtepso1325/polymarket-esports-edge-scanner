@@ -1,0 +1,19 @@
+{
+  "name": "polymarket-esports-edge-scanner",
+  "version": "0.1.0",
+  "description": "Polymarket LoL/CS2 esports edge scanner using page-captured Gamma API markets and Elo estimates.",
+  "type": "module",
+  "bin": {
+    "polymarket-esports-edge-scanner": "./scanner.mjs"
+  },
+  "scripts": {
+    "scan": "node scanner.mjs",
+    "scan:save": "node scanner.mjs --save",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  },
+  "devDependencies": {}
+}
+
